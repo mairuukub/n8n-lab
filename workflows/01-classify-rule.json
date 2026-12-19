@@ -1,6 +1,6 @@
 [
   {
-    "updatedAt": "2026-12-19T12:44:27.382Z",
+    "updatedAt": "2026-12-19T12:49:56.407Z",
     "createdAt": "2026-12-19T12:39:51.588Z",
     "id": "dcYbDfSrcdFoZ6ah",
     "name": "01-classify-rule",
@@ -26,7 +26,7 @@
               {
                 "id": "9f08fa2c-c710-434c-a630-56c60aa901c4",
                 "name": "message",
-                "value": "ของยังไม่ได้รับเลย",
+                "value": "ผ้าขาด",
                 "type": "string"
               }
             ]
@@ -60,9 +60,18 @@
                   "type": "string",
                   "operation": "contains"
                 }
+              },
+              {
+                "id": "c23341c2-dfec-49bf-b7c7-c5f11d57f94e",
+                "leftValue": "={{ $json.message }}",
+                "rightValue": "ขาด",
+                "operator": {
+                  "type": "string",
+                  "operation": "contains"
+                }
               }
             ],
-            "combinator": "and"
+            "combinator": "or"
           },
           "options": {}
         },
@@ -172,9 +181,9 @@
     "meta": null,
     "nodeGroups": [],
     "pinData": {},
-    "versionId": "9ec8de23-dc47-4bd8-b9a6-84ecd5e962c6",
+    "versionId": "d9600940-f91f-45e6-aa28-95dde2c5230a",
     "activeVersionId": null,
-    "versionCounter": 21,
+    "versionCounter": 27,
     "triggerCount": 0,
     "sourceWorkflowId": null,
     "tags": [],
